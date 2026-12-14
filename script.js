@@ -6,7 +6,7 @@ const PROFILE = {
   role: "Full-Stack Developer",
   location: "Bohol, Philippines",
   lab: "MAKASA Laboratory",
-  status: "Building iQueue: campus queueing platform",
+  status: "Building Pinnly: personal walls for anonymous notes",
   about: [
     "I build full-stack systems that real people use every day: a campus-wide",
     "queueing platform, an irrigation survey dashboard for farmers, and a",
@@ -24,6 +24,13 @@ const PROFILE = {
     Testing: ["Vitest", "Jest", "Supertest"],
   },
   projects: [
+    {
+      name: "Pinnly",
+      desc: "Your personal wall for everyone's words: everyone gets their own wall where friends can pin anonymous notes. Coming soon.",
+      stack: "Next.js · TypeScript · Tailwind · Express · Prisma · MySQL",
+      link: "https://github.com/adrianniel/Pinnly",
+      linkLabel: "soon ↗",
+    },
     {
       name: "Tumbli",
       desc: "A floating water buddy for Windows: a little bottle with a face that docks at the screen edge, fills up as you drink and reminds you to take a break.",
@@ -46,6 +53,12 @@ const PROFILE = {
       desc: "Point-of-sale and pharmacy operations workspace with role-based screens for owners, admins and cashiers.",
       stack: "React · TypeScript · Vite · NestJS · MySQL",
       link: "https://dagohoypharmacy.boncales.com/",
+    },
+    {
+      name: "Portfolio",
+      desc: "My personal site: one view at a time, project pages, live visitor presence and Pako, a hummingbird guide.",
+      stack: "React · TypeScript · Vite · Tailwind · Supabase",
+      link: "https://nieladrian.vercel.app/",
     },
   ],
   contact: [
