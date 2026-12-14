@@ -6,22 +6,26 @@ const PROFILE = {
   role: "Full-Stack Developer",
   location: "Bohol, Philippines",
   lab: "MAKASA Laboratory",
-  status: "Building Pinnly: personal walls for anonymous notes",
+  status: "Now building Pinnly and iQueue",
   about: [
-    "I build full-stack systems that real people use every day: a campus-wide",
-    "queueing platform, an irrigation survey dashboard for farmers, and a",
-    "point-of-sale workspace for a pharmacy.",
+    "I'm passionate about exploring technology, building software, and turning",
+    "ideas into practical solutions. I enjoy developing applications,",
+    "experimenting with new tools, and continuously improving my skills through",
+    "hands-on projects.",
     "",
-    "React and Next.js on the web, Expo / React Native on mobile, and Node.js",
-    "with Express, NestJS and Prisma behind them.",
+    "Always curious, always learning, and always looking for new ways to create",
+    "something meaningful.",
   ],
   stack: {
-    Languages: ["TypeScript", "JavaScript", "SQL", "C++", "PHP"],
-    Frontend: ["React", "Next.js", "Tailwind CSS", "Vite"],
-    Mobile: ["Expo", "React Native"],
-    Backend: ["Node.js", "Express", "NestJS", "Prisma"],
-    Data: ["MySQL", "MariaDB"],
+    Languages: ["TypeScript", "JavaScript", "Java", "C", "C++", "Python", "PHP", "Rust", "Dart", "SQL"],
+    Frontend: ["React", "Next.js", "Tailwind CSS", "Vite", "HTML", "CSS"],
+    "Mobile & desktop": ["React Native", "Expo", "Flutter", "Tauri"],
+    Backend: ["Node.js", "Express", "NestJS", "Prisma", "REST APIs"],
+    Databases: ["MySQL", "MariaDB", "PostgreSQL", "Supabase"],
     Testing: ["Vitest", "Jest", "Supertest"],
+    "Deploy & hosting": ["Git", "GitHub", "Vercel", "Hostinger", "Docker", "Cloudflare"],
+    Tools: ["VS Code", "Android Studio", "Notion"],
+    "Design & media": ["Figma", "Canva", "Photoshop", "CapCut", "DaVinci Resolve"],
   },
   projects: [
     {
@@ -62,8 +66,14 @@ const PROFILE = {
     },
   ],
   contact: [
+    ["Portfolio", "nieladrian.vercel.app", "https://nieladrian.vercel.app/"],
     ["GitHub", "github.com/adrianniel", "https://github.com/adrianniel"],
     ["Email", "adrianniel.garig@gmail.com", "mailto:adrianniel.garig@gmail.com"],
+    ["Instagram", "@vynyx0", "https://www.instagram.com/vynyx0/"],
+    ["X", "@adrianniel2005", "https://x.com/adrianniel2005"],
+    ["TikTok", "@adrianniel.dev", "https://www.tiktok.com/@adrianniel.dev"],
+    ["Threads", "@vynyx0", "https://www.threads.com/@vynyx0"],
+    ["Discord", "Join my server", "https://discord.gg/TsDjh35Q"],
   ],
 };
 
@@ -208,7 +218,7 @@ const COMMANDS = {
     help: "how to reach me",
     run: () =>
       PROFILE.contact.map(([k, label, href]) =>
-        kv(k, `<a href="${href}" target="_blank" rel="noopener">${esc(label)}</a>`, 8),
+        kv(k, `<a href="${href}" target="_blank" rel="noopener">${esc(label)}</a>`, 10),
       ),
   },
   help: {
